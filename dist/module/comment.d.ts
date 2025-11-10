@@ -1,0 +1,60 @@
+import mongoose from "mongoose";
+declare const Comment: mongoose.Model<{
+    createdAt: NativeDate;
+    updatedAt: NativeDate;
+} & {
+    user: mongoose.Types.ObjectId;
+    description: string;
+    pin: mongoose.Types.ObjectId;
+}, {}, {}, {}, mongoose.Document<unknown, {}, {
+    createdAt: NativeDate;
+    updatedAt: NativeDate;
+} & {
+    user: mongoose.Types.ObjectId;
+    description: string;
+    pin: mongoose.Types.ObjectId;
+}, {}, {
+    timestamps: true;
+}> & {
+    createdAt: NativeDate;
+    updatedAt: NativeDate;
+} & {
+    user: mongoose.Types.ObjectId;
+    description: string;
+    pin: mongoose.Types.ObjectId;
+} & {
+    _id: mongoose.Types.ObjectId;
+} & {
+    __v: number;
+}, mongoose.Schema<any, mongoose.Model<any, any, any, any, any, any>, {}, {}, {}, {}, {
+    timestamps: true;
+}, {
+    createdAt: NativeDate;
+    updatedAt: NativeDate;
+} & {
+    user: mongoose.Types.ObjectId;
+    description: string;
+    pin: mongoose.Types.ObjectId;
+}, mongoose.Document<unknown, {}, mongoose.FlatRecord<{
+    createdAt: NativeDate;
+    updatedAt: NativeDate;
+} & {
+    user: mongoose.Types.ObjectId;
+    description: string;
+    pin: mongoose.Types.ObjectId;
+}>, {}, mongoose.ResolveSchemaOptions<{
+    timestamps: true;
+}>> & mongoose.FlatRecord<{
+    createdAt: NativeDate;
+    updatedAt: NativeDate;
+} & {
+    user: mongoose.Types.ObjectId;
+    description: string;
+    pin: mongoose.Types.ObjectId;
+}> & {
+    _id: mongoose.Types.ObjectId;
+} & {
+    __v: number;
+}>>;
+export default Comment;
+//# sourceMappingURL=comment.d.ts.map
